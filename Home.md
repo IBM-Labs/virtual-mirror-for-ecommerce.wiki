@@ -90,7 +90,7 @@ In this code pattern, we will develop a hybrid mobile application using Mobile F
 
 > List any IBM Developer resources that are closely related to this pattern, such as other patterns, blog posts, tutorials, etc..
 
-* [title](url): description
+* [Recommendation system based on visual recognition](https://github.com/IBM/recommender-with-watson-visual-recognition): This is a code pattern which uses hybrid mobile application which has Mobile First Foundation integrated with recommendation system based on Watson Visual Recognition ,which takes in an image of the user as an input and based on his/her features(like age, gender, etc), it returns a personalised recommendation of jewellery products.This can be extended to any other product.
 
 # Announcement
 
