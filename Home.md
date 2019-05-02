@@ -4,7 +4,7 @@ Virtual Mirror for E-Commerce
 
 # Long title
 
-Integrate a Virtual mirror with application recommended e-commerce products.
+Integrate a Virtual mirror with an application recommending e-commerce products.
 
 # Author
 
