@@ -9,9 +9,9 @@ Integrate a Virtual mirror with an application recommending e-commerce products.
 # Author
 
 * Rahul Reddy Ravipally <raravi86@in.ibm.com>
-* Muralidhar N Chavan <muralidhar.chavan@in.ibm.com>
-* Manjula G Hosurmath <mhosurma@in.ibm.com>
 * Balaji Kadambi <bkadambi@in.ibm.com>
+* Manjula G Hosurmath <mhosurma@in.ibm.com>
+
 
 # URLs
 
